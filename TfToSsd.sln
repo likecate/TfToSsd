@@ -1,11 +1,59 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37906.3 d17.14
+VisualStudioVersion = 17.14.37906.3
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TfToSsd.Domain", "src\TfToSsd.Domain\TfToSsd.Domain.csproj", "{EFCCD469-DC36-EBD2-58CC-EEFEDA707BC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TfToSsd.Application", "src\TfToSsd.Application\TfToSsd.Application.csproj", "{3274C027-0271-423F-BD88-76D282CEEA5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TfToSsd.Infrastructure", "src\TfToSsd.Infrastructure\TfToSsd.Infrastructure.csproj", "{149966C4-71D6-4BC3-B60F-6D5F35FC86EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TfToSsd.Contracts", "src\TfToSsd.Contracts\TfToSsd.Contracts.csproj", "{D07B1249-579D-4D9F-B902-97BB40BC7280}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{9B1365E6-342B-49FF-936B-B1FA53C2EEBA}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "解决方案项", "解决方案项", "{9FA3D6BD-1EC1-3BA5-80CB-CE02773A58D5}"
+	ProjectSection(SolutionItems) = preProject
+		Directory.Build.props = Directory.Build.props
+	EndProjectSection
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFCCD469-DC36-EBD2-58CC-EEFEDA707BC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFCCD469-DC36-EBD2-58CC-EEFEDA707BC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFCCD469-DC36-EBD2-58CC-EEFEDA707BC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFCCD469-DC36-EBD2-58CC-EEFEDA707BC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3274C027-0271-423F-BD88-76D282CEEA5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3274C027-0271-423F-BD88-76D282CEEA5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3274C027-0271-423F-BD88-76D282CEEA5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3274C027-0271-423F-BD88-76D282CEEA5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{149966C4-71D6-4BC3-B60F-6D5F35FC86EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{149966C4-71D6-4BC3-B60F-6D5F35FC86EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{149966C4-71D6-4BC3-B60F-6D5F35FC86EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{149966C4-71D6-4BC3-B60F-6D5F35FC86EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D07B1249-579D-4D9F-B902-97BB40BC7280}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D07B1249-579D-4D9F-B902-97BB40BC7280}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D07B1249-579D-4D9F-B902-97BB40BC7280}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D07B1249-579D-4D9F-B902-97BB40BC7280}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EFCCD469-DC36-EBD2-58CC-EEFEDA707BC9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{3274C027-0271-423F-BD88-76D282CEEA5C} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{149966C4-71D6-4BC3-B60F-6D5F35FC86EF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D07B1249-579D-4D9F-B902-97BB40BC7280} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {6E532B39-4413-4AAF-BD4A-DDB7261C5E1A}
