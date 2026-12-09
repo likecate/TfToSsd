@@ -1,0 +1,33 @@
+<!--
+  Directory.Build.props
+  作用：MSBuild 会从从每个项目所在目录逐级向上查找本文件，找到最近的一个就导入。
+  导入时机在项目文件正文之前，因此这里设置的都是"默认值"，
+  项目自己的 <PropertyGroup> 可以覆盖；若需要强制覆盖，应改用 Directory.Build.targets。
+-->
+<Project>
+    
+    <!-- 全局默认设置：对本文件覆盖范围内所有项目生效 -->
+    <PropertyGroup>
+        
+        <!-- 启用可空引用类型 -->
+        <Nullable>enable</Nullable>
+
+        <!-- 启用隐式 using 指令 -->
+        <ImplicitUsings>enable</ImplicitUsings>
+
+        <!-- 所有警告都将被视为错误 -->
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+        <!-- 生成 XML 文档文件 -->
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        
+    </PropertyGroup>
+
+    <!-- 测试项目特有设置 -->
+    <PropertyGroup Condition="$(MSBuildProjectName.EndsWith('.Tests'))">
+
+        <!-- 测试项目不生成 XML 文档文件 -->
+        <GenerateDocumentationFile>false</GenerateDocumentationFile>
+        
+    </PropertyGroup>
+</Project>
