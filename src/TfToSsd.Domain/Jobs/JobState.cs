@@ -31,7 +31,7 @@ public enum JobState
     Failed = 4,
 
     /// <summary>
-    /// 与取消
+    /// 已取消
     /// </summary>
     Cancelled = 5
 }
