@@ -7,7 +7,7 @@ namespace TfToSsd.Domain.Tests;
 /// </summary>
 public sealed class CopyUnitTests
 {
-    private static CopyUnit NewUnit() => new(@"D:\code\C#\2022\Demo\TfToSsd\test\source", @"D:\code\C#\2022\Demo\TfToSsd\test\target", "archive");
+    private static CopyUnit NewUnit() => new(@"C:\source", @"D:\target", "archive");
 
     [Fact]
     public void Start_FromPending_MovesToRunning()
