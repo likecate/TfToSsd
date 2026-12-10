@@ -8,7 +8,7 @@ namespace TfToSsd.Domain.Tests;
 /// </summary>
 public sealed class CopyJobTests
 {
-    private static CopyUnit NewUnit() => new(@"D:\code\C#\2022\Demo\TfToSsd\test\source", @"D:\code\C#\2022\Demo\TfToSsd\test\target", "archive");
+    private static CopyUnit NewUnit() => new(@"C:\source", @"D:\target", "archive");
 
     [Fact]
     public void Create_WithoutUnits_ReturnFailure()
