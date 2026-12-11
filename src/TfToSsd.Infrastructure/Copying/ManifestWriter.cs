@@ -37,7 +37,12 @@ internal static class ManifestWriter
             file.ErrorMessage)).ToList();
 
         // 构造参与哈希的内容体；版本号固定为 1，作为清单格式的演进锚点。
-        var payload = new ManifestPayload(1, runId, mode, status, manifestFiles);
+        var payload = new ManifestPayload(
+            ManifestCodec.CurrentSchemaVersion,
+            runId,
+            mode,
+            status,
+            manifestFiles);
 
         // 先算内容体摘要，再回填进文档，避免"哈希包含自身"的自引用问题。
         var hash = ManifestCodec.ComputeHash(payload);

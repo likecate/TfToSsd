@@ -67,6 +67,11 @@ internal sealed record ManifestDocument(
 internal static class ManifestCodec
 {
     /// <summary>
+    /// 当前支持并写入的清单 schema 版本
+    /// </summary>
+    internal const int CurrentSchemaVersion = 1;
+
+    /// <summary>
     /// 落盘清单的JSON序列化选项：美化，便于人工阅读和调试
     /// </summary>
     internal static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
