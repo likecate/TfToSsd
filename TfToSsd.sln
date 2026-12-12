@@ -29,6 +29,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TfToSsd.Domain.Tests", "tes
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TfToSsd.Application.Tests", "tests\TfToSsd.Application.Tests\TfToSsd.Application.Tests.csproj", "{DA6D3BC8-CDEB-4634-A518-69C36E00AE2F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TfToSsd.Infrastructure.Tests", "tests\TfToSsd.Infrastructure.Tests\TfToSsd.Infrastructure.Tests.csproj", "{845786AB-996C-4EB3-881D-5844151C7D7C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -59,6 +61,10 @@ Global
 		{DA6D3BC8-CDEB-4634-A518-69C36E00AE2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DA6D3BC8-CDEB-4634-A518-69C36E00AE2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DA6D3BC8-CDEB-4634-A518-69C36E00AE2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{845786AB-996C-4EB3-881D-5844151C7D7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{845786AB-996C-4EB3-881D-5844151C7D7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{845786AB-996C-4EB3-881D-5844151C7D7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{845786AB-996C-4EB3-881D-5844151C7D7C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -70,6 +76,7 @@ Global
 		{D07B1249-579D-4D9F-B902-97BB40BC7280} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{95EEF5F2-0A82-4308-AD9C-CEE36C219735} = {0088152D-3B96-458D-958E-A4001636C1A1}
 		{DA6D3BC8-CDEB-4634-A518-69C36E00AE2F} = {0088152D-3B96-458D-958E-A4001636C1A1}
+		{845786AB-996C-4EB3-881D-5844151C7D7C} = {0088152D-3B96-458D-958E-A4001636C1A1}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {6E532B39-4413-4AAF-BD4A-DDB7261C5E1A}

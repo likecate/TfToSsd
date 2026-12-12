@@ -108,7 +108,7 @@ internal static class ManifestCodec
     /// <returns>形如 "sha256:xxxx" 的摘要字符串。</returns>
     public static string ComputeHash(ManifestPayload payload)
     {
-        var canonical = JsonSerializer.SerializeToUtf8Bytes(payload, JsonOptions);
+        var canonical = JsonSerializer.SerializeToUtf8Bytes(payload, _hashOptions);
         var hash = System.Security.Cryptography.SHA256.HashData(canonical);
         return "sha256:" + Convert.ToHexString(hash).ToLowerInvariant();
     }

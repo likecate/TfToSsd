@@ -115,7 +115,7 @@ internal sealed class ScanPlanner
             {
                 if (isRoot)  // 根目录读不了
                 {
-                    throw;  // 重抛后`FileCopyEngine` 的扫描 catch 会把它映射为`TF2-IO-002`
+                    throw;  // 重抛后`FileCopyEngine` 的扫描 catch 会把它映射为`TFS-IO-002`
                 }
 
                 AddIssue(

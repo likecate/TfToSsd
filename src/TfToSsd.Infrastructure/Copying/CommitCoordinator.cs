@@ -3,7 +3,7 @@ namespace TfToSsd.Infrastructure.Copying;
 /// <summary>
 /// 暂存文件到最终路径的原子提交
 /// </summary>
-internal static class CommintCoordinator
+internal static class CommitCoordinator
 {
     /// <summary>确认目标不存在并创建父目录。</summary>
     public static void PrepareDestination(string destination)
