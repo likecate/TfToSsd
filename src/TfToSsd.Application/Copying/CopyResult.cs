@@ -7,7 +7,7 @@ namespace TfToSsd.Application.Copying;
 /// <param name="CopiedFiles">成功复制文件数</param>
 /// <param name="SkippedFiles">跳过文件数</param>
 /// <param name="FailedFiles">失败文件数</param>
-/// <param name="BytesCopid">有效复制字节数</param>
+/// <param name="BytesCopied">有效复制字节数</param>
 /// <param name="Cancelled">是否取消</param>
 /// <param name="ManifestPath">清单路径；未写清单时为 null</param>
 /// <param name="Failures">失败列表</param>
@@ -16,7 +16,7 @@ public sealed record CopyResult(
     int CopiedFiles,
     int SkippedFiles,
     int FailedFiles,
-    long BytesCopid,
+    long BytesCopied,
     bool Cancelled,
     string? ManifestPath,
     IReadOnlyList<CopyFailure> Failures)
