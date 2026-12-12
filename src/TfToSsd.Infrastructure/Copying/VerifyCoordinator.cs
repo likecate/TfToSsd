@@ -1,6 +1,6 @@
 using TfToSsd.Infrastructure.Copying;
 
-namespace Tf2ssd.Infrastructure.Copying;
+namespace TfToSsd.Infrastructure.Copying;
 
 /// <summary>安全模式回读校验。</summary>
 internal static class VerifyCoordinator

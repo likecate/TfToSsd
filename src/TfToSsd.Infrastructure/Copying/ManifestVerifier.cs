@@ -1,7 +1,7 @@
 using System.Text.Json;
 using TfToSsd.Infrastructure.Copying;
 
-namespace Tf2ssd.Infrastructure.Copying;
+namespace TfToSsd.Infrastructure.Copying;
 
 /// <summary>
 /// 清单离线复核工具

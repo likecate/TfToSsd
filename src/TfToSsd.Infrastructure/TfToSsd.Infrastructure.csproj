@@ -9,4 +9,8 @@
         <ProjectReference Include="..\TfToSsd.Application\TfToSsd.Application.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+        <InternalsVisibleTo Include="TfToSsd.Infrastructure.Tests" />
+    </ItemGroup>
+
 </Project>
